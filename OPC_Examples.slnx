@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="OPC.Client/OPC.Client.csproj" />
+  <Project Path="OPC.Server/OPC.Server.csproj" />
+</Solution>
